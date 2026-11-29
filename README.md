@@ -102,3 +102,24 @@ O Banco de dados físico ficou assim
 
 # Animal
 <img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
+
+# Cliente
+<img width="1836" height="838" alt="Captura de tela 2026-11-29 193907" src="https://github.com/user-attachments/assets/89f40362-d88b-4824-a512-8d1584c2340d" />
+
+# Consulta
+<img width="1832" height="831" alt="Criação da tabela (consulta)" src="https://github.com/user-attachments/assets/f03e79ee-20b4-4e8e-846e-cb21fde24c54" />
+
+# Consulta_procedimento
+<img width="1840" height="841" alt="Criação da tabela (consulta_procedimento)" src="https://github.com/user-attachments/assets/23210d3d-54ad-4bab-a616-51cda65aae2b" />
+
+# Pagamento
+<img width="1840" height="482" alt="Captura de tela 2026-11-29 194444" src="https://github.com/user-attachments/assets/efd648e1-9e6f-4edf-8da7-764625c1121d" />
+
+# Procedimento
+<img width="1843" height="842" alt="Criação da tabela (procedimento)" src="https://github.com/user-attachments/assets/b34cb9a9-81b5-4b11-a409-7135cbdebed4" />
+
+# Telefone
+<img width="1833" height="835" alt="Criação da tabela (telefone)" src="https://github.com/user-attachments/assets/2976ec60-3c32-4a03-b384-ba96cb1bff61" />
+
+# Veterinario
+<img width="1847" height="842" alt="Criação da tabela (veterinario)" src="https://github.com/user-attachments/assets/41c57d58-3a72-44b2-8248-abcbee00a471" />
