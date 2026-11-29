@@ -8,4 +8,45 @@ A clínica possui cinco funcionários, sendo três médicos veterinários, uma r
 Atualmente, a clínica realiza seus atendimentos de maneira manual. Os dados dos clientes e dos animais são registrados em fichas de papel, os agendamentos são controlados por uma agenda física e os pagamentos são anotados em planilhas separadas.
 Com o crescimento da quantidade de clientes e atendimentos, a administração percebeu a necessidade de informatizar seus processos, centralizando as informações em um único sistema.
 
-# 1.2
+# 1.2 Problema ou necessidade que será resolvida pelo sistema
+A clínica enfrenta dificuldades para organizar suas atividades devido à falta de um sistema informatizado integrado.
+Entre os principais problemas identificados estão:
+
+•	Dificuldade para localizar rapidamente os dados dos clientes e dos animais.
+•	Perda de informações sobre consultas, diagnósticos e tratamentos realizados.
+•	Conflitos de horários e falhas no agendamento de consultas.
+•	Dificuldade para acompanhar os procedimentos realizados em cada atendimento.
+•	Falta de controle eficiente dos pagamentos, incluindo valores pendentes e parcelamentos.
+•	Dificuldade para consultar o histórico de atendimento dos animais.
+Para resolver esses problemas, a PetVida necessita de um Sistema de Gestão de Clínica Veterinária que permita cadastrar clientes, animais e veterinários, registrar consultas, controlar procedimentos e organizar os pagamentos.
+
+O sistema deverá armazenar todas as informações em um banco de dados, permitindo que os funcionários autorizados consultem e atualizem os registros de maneira rápida e segura.
+
+Com a implantação do sistema, espera-se reduzir erros administrativos, melhorar a organização dos atendimentos e proporcionar um serviço mais eficiente aos clientes e seus animais.
+
+# 1.3 Identificação das entidades, atributos e relacionamentos
+Com base nas necessidades da clínica, foram identificadas sete entidades principais para o desenvolvimento do banco de dados.
+Entidades e atributos
+# Entidade	               Atributos
+  Cliente	                  id_cliente, nome, CPF, e-mail, endereço
+  Telefone                  id_telefone, id_cliente, numero_telefone
+  Animal	                  id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
+  Veterinário	              id_veterinario, nome, CPF, crmv, especialidade
+  Consulta	                id_consulta, data, motivo, diagnóstico, observações, id_animal, id_veterinario
+  Procedimento              id_procedimento, nome, descrição
+  Consulta_Procedimento	    id_consulta, id_procedimento, quantidade
+  Pagamento	                id_pagamento, data do pagamento, valor, forma de pagamento,  id_consulta
+  
+Os identificadores de cada entidade são utilizados como chaves primárias (PK). Os campos que fazem referência a outras entidades são chaves estrangeiras (FK).
+
+# Relacionamentos entre as entidades
+Cliente e Animal — 1:N
+Um cliente pode possuir um ou vários animais cadastrados na clínica. Cada animal está vinculado a um único cliente responsável.
+Animal e Consulta — 1:N
+Um animal pode realizar várias consultas ao longo do tempo. Cada consulta é registrada para um único animal.
+Veterinário e Consulta — 1:N
+Um veterinário pode realizar diversas consultas. Cada consulta é atribuída a um único veterinário responsável pelo atendimento.
+Consulta e Procedimento — N:N
+Uma consulta pode incluir vários procedimentos, como vacinação, exames e cirurgias. Um procedimento também pode ser realizado em diversas consultas. Esse relacionamento é representado pela entidade associativa Consulta_Procedimento.
+Consulta e Pagamento — 1:N
+Uma consulta pode possuir um ou vários pagamentos, permitindo o controle de parcelamentos. Cada pagamento está vinculado a uma única consulta.
