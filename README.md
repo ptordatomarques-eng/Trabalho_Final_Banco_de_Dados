@@ -276,3 +276,29 @@ https://github.com/user-attachments/assets/e98797d7-487b-4dad-9524-0b162b15ee78
 # Tabela -Veterinário
 https://github.com/user-attachments/assets/098482e4-0226-44e9-a954-8c7458a57afc
 
+# 5.2 Dados nas Tabelas
+No final do processo de criação de dados, assim ficou os dados nas suas respectivas tabelas:
+
+# Tabela - Animal
+<img width="1832" height="837" alt="Dados da tabela (animal)" src="https://github.com/user-attachments/assets/b681d02f-286d-46ce-8a05-70e894bbc8d2" />
+
+# Tabela - Cliente 
+<img width="1832" height="841" alt="Dados da tabela (cliente)" src="https://github.com/user-attachments/assets/0b403bb7-7879-4328-b580-a286185bb66b" />
+
+# Tabela - Consulta
+<img width="1831" height="840" alt="Dados da tabela (consulta)" src="https://github.com/user-attachments/assets/134db6c0-c755-4348-9231-cd772ac11873" />
+
+# Tabela - Consulta_procedimento
+<img width="1832" height="840" alt="Dados da tabela (consulta_procedimento)" src="https://github.com/user-attachments/assets/eb948ce9-97b5-4f70-a4a5-0360980066f8" />
+
+# Tabela - Pagamento
+<img width="1833" height="847" alt="Dados da tabela (pagamento)" src="https://github.com/user-attachments/assets/57fcfa06-dbbd-477f-b841-2b54c6427e37" />
+
+# Tabela - Procedimento
+<img width="1833" height="842" alt="Dados da tabela (procedimento)" src="https://github.com/user-attachments/assets/081f3369-32e4-4dca-b382-bc8d88a0b8cb" />
+
+# Tabela - Telefone
+<img width="1833" height="837" alt="Dados da tabela (telefone)" src="https://github.com/user-attachments/assets/8678b179-395a-4156-a1f0-708cf1c6f02c" />
+
+# Tabela - Veterinário
+<img width="1836" height="842" alt="Dados da tabela (veterinario)" src="https://github.com/user-attachments/assets/53d8106e-733f-4894-8b4e-d1a64dcf10ad" />
