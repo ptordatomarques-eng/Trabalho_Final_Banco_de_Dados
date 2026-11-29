@@ -39,12 +39,19 @@ Entidades e atributos
 
   # Atributos
    id_cliente, nome, CPF, e-mail, endereço
+   
    id_telefone, id_cliente, numero_telefone
-	  id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
+   
+   id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
+	  
    id_veterinario, nome, CPF, crmv, especialidade
-	  id_consulta, data, motivo, diagnóstico, observações, id_animal, id_veterinario
+   
+   id_consulta, data, motivo, diagnóstico, observações, id_animal, id_veterinario
+	  
    id_procedimento, nome, descrição
+   
    id_consulta, id_procedimento, quantidade
+   
    id_pagamento, data do pagamento, valor, forma de pagamento,  id_consulta
   
 Os identificadores de cada entidade são utilizados como chaves primárias (PK). Os campos que fazem referência a outras entidades são chaves estrangeiras (FK).
