@@ -104,19 +104,39 @@ O Banco de dados físico ficou assim
 <img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
 
 CREATE TABLE animal (
+
   id_animal INT PRIMARY KEY,
+  
   nome VARCHAR(30) NOT NULL,
+  
   raca VARCHAR(25) NOT NULL,
+  
   sexo VARCHAR(15) NOT NULL,
+  
   data_nascimento DATE NOT NULL,
+  
   peso DECIMAL(10,2) NOT NULL,
+  
   id_cliente INT NOT NULL REFERENCES cliente(id_cliente)
+  
   );
   
 # Cliente
-<img width="1836" height="476" alt="Captura de tela 2026-11-29 193907" src="https://github.com/user-attachments/assets/d3743f15-8660-4717-a33a-3530ae9d9a51" />
+<img width="1841" height="492" alt="Captura de tela 2026-11-29 203245" src="https://github.com/user-attachments/assets/943504d2-3763-42ac-8602-02d53acc0ff9" />
 
+CREATE TABLE cliente (
 
+  id_cliente INT PRIMARY KEY,
+  
+  nome VARCHAR(70) NOT NULL,
+  
+  cpf VARCHAR(11) NOT NULL,
+  
+  email VARCHAR(70) NOT NULL UNIQUE,
+  
+  endereco VARCHAR(50) NOT NULL
+  
+  );
 # Consulta
 <img width="1832" height="831" alt="Criação da tabela (consulta)" src="https://github.com/user-attachments/assets/f03e79ee-20b4-4e8e-846e-cb21fde24c54" />
 
