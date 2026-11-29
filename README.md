@@ -27,7 +27,7 @@ Com a implantação do sistema, espera-se reduzir erros administrativos, melhora
 # 1.3 Identificação das entidades, atributos e relacionamentos
 Com base nas necessidades da clínica, foram identificadas sete entidades principais para o desenvolvimento do banco de dados.
 Entidades e atributos
-# Entidade	               Atributos
+  *Entidade*               *Atributos*
   Cliente	                  id_cliente, nome, CPF, e-mail, endereço
   Telefone                  id_telefone, id_cliente, numero_telefone
   Animal	                  id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
