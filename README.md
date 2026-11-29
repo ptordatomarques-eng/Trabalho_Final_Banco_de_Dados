@@ -103,8 +103,19 @@ O Banco de dados físico ficou assim
 # Animal
 <img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
 
+CREATE TABLE animal (
+  id_animal INT PRIMARY KEY,
+  nome VARCHAR(30) NOT NULL,
+  raca VARCHAR(25) NOT NULL,
+  sexo VARCHAR(15) NOT NULL,
+  data_nascimento DATE NOT NULL,
+  peso DECIMAL(10,2) NOT NULL,
+  id_cliente INT NOT NULL REFERENCES cliente(id_cliente)
+  );
+  
 # Cliente
 <img width="1836" height="476" alt="Captura de tela 2026-11-29 193907" src="https://github.com/user-attachments/assets/d3743f15-8660-4717-a33a-3530ae9d9a51" />
+
 
 # Consulta
 <img width="1832" height="831" alt="Criação da tabela (consulta)" src="https://github.com/user-attachments/assets/f03e79ee-20b4-4e8e-846e-cb21fde24c54" />
@@ -146,27 +157,27 @@ Foram ao todo 4000 dados registrados em um total de 8 tabelas, sendo eles:
 # 5.1 Criação dos Dados
 Estrutura de dados que entrará no Banco de dados
 
-# Animal
+# Tabela - Animal
 https://github.com/user-attachments/assets/dec3bc1a-2264-428b-a792-066b3c5688f6
 
-# Cliente
+# Tabela - Cliente
 https://github.com/user-attachments/assets/5e0df9d8-a6eb-4081-b96f-68f5373a41d5
 
-# Consulta
+# Tabela - Consulta
 https://github.com/user-attachments/assets/c9ebf3a6-3794-4d0a-a05e-003a9bae6d23
 
-# Consulta_procedimento
+# Tabela - Consulta_procedimento
 https://github.com/user-attachments/assets/b134f11a-129f-4b9d-b1c1-7fa6b97bbe6b
 
-# Pagamento
+# Tabela - Pagamento
 https://github.com/user-attachments/assets/bb9498ff-8706-4bbe-9130-ba2040e7e480
 
-# Procedimento
+# Tabela - Procedimento
 https://github.com/user-attachments/assets/fcbf264a-c4b7-4c8d-a55a-5a047f65d562
 
-# Telefone
+# Tabela - Telefone
 https://github.com/user-attachments/assets/e98797d7-487b-4dad-9524-0b162b15ee78
 
-# Veterinário
+# Tabela -Veterinário
 https://github.com/user-attachments/assets/098482e4-0226-44e9-a954-8c7458a57afc
 
