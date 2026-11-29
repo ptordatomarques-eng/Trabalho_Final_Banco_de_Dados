@@ -99,4 +99,6 @@ O Banco de dados físico ficou assim
 <img width="1136" height="752" alt="Captura de tela 2026-11-29 192636" src="https://github.com/user-attachments/assets/05a2a45b-ad7c-41b8-b639-7a5dae0cb8fb" />
 
 # 4.1 Criação das tabelas
+
+# Animal
 <img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
