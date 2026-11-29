@@ -84,4 +84,7 @@ O banco de dados deverá garantir que as informações estejam organizadas, rela
 # 2. Modelagem Conceitual
 
 O modelo conceitual identificou as seguintes entidades:
-<img width="1917" height="807" alt="DER" src="https://github.com/user-attachments/assets/ef20d06f-023c-476e-8d0b-397fc589268e" />
+<img width="1917" height="911" alt="DER" src="https://github.com/user-attachments/assets/72c9d571-e8db-42da-92f4-33c999d85ab9" />
+As entidades que foram colocadas no modelo conceitual foi:
+
+Cliente - Animal - Consulta - Procedimento - Pagamento - Veterinario
