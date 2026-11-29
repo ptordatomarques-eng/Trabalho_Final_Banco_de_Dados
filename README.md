@@ -140,21 +140,96 @@ CREATE TABLE cliente (
 # Consulta
 <img width="1832" height="831" alt="Criação da tabela (consulta)" src="https://github.com/user-attachments/assets/f03e79ee-20b4-4e8e-846e-cb21fde24c54" />
 
+CREATE TABLE consulta (
+
+  id_consulta INT PRIMARY KEY,
+
+  data DATE NOT NULL,
+
+  motivo VARCHAR(40) NOT NULL,
+
+  diagnostico VARCHAR(50) NOT NULL,
+
+  observacoes VARCHAR(100) NOT NULL,
+
+  id_animal INT NOT NULL REFERENCES animal(id_animal),
+
+  id_veterinario INT NOT NULL REFERENCES veterinario(id_veterinario)
+
+  );
+
 # Consulta_procedimento
 <img width="1840" height="841" alt="Criação da tabela (consulta_procedimento)" src="https://github.com/user-attachments/assets/23210d3d-54ad-4bab-a616-51cda65aae2b" />
+
+CREATE TABLE consulta_procedimento (
+
+  id_procedimento INT NOT NULL REFERENCES procedimento(id_procedimento),
+
+  id_consulta INT NOT NULL REFERENCES consulta(id_consulta),
+
+  quantidade INT NOT NULL
+  
+  );
 
 # Pagamento
 <img width="1840" height="482" alt="Captura de tela 2026-11-29 194444" src="https://github.com/user-attachments/assets/efd648e1-9e6f-4edf-8da7-764625c1121d" />
 
+CREATE TABLE pagamento (
+
+  id_pagamento INT PRIMARY KEY,
+
+  data_pagamento DATE NOT NULL,
+
+  valor DECIMAL(10,2) NOT NULL,
+
+  forma_pagamento VARCHAR(35) NOT NULL,
+
+  id_consulta INT NOT NULL REFERENCES consulta(id_consulta)
+
+);
+
 # Procedimento
 <img width="1843" height="842" alt="Criação da tabela (procedimento)" src="https://github.com/user-attachments/assets/b34cb9a9-81b5-4b11-a409-7135cbdebed4" />
+
+CREATE TABLE procedimento (
+
+  id_procedimento INT PRIMARY KEY,
+
+  nome VARCHAR(80) NOT NULL,
+
+  descricao VARCHAR(250) NOT NULL
+
+  );
 
 # Telefone
 <img width="1833" height="835" alt="Criação da tabela (telefone)" src="https://github.com/user-attachments/assets/2976ec60-3c32-4a03-b384-ba96cb1bff61" />
 
+CREATE TABLE telefone (
+
+  id_telefone INT PRIMARY KEY,
+
+  id_cliente INT NOT NULL REFERENCES cliente(id_cliente),
+
+  numero_telefone VARCHAR(15) NOT NULL
+
+);
+
 # Veterinario
 <img width="1847" height="842" alt="Criação da tabela (veterinario)" src="https://github.com/user-attachments/assets/41c57d58-3a72-44b2-8248-abcbee00a471" />
 
+CREATE TABLE veterinario (
+
+  id_veterinario INT PRIMARY KEY,
+
+  nome VARCHAR(70) NOT NULL,
+
+  cpf VARCHAR(11) NOT NULL,
+
+  especialidade VARCHAR(50) NOT NULL,
+
+  crmv VARCHAR(20) NOT NULL UNIQUE
+
+);
 # 5. Dados
 Foram ao todo 4000 dados registrados em um total de 8 tabelas, sendo eles:
 
