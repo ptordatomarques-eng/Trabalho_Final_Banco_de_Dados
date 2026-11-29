@@ -87,7 +87,7 @@ O modelo conceitual identificou as seguintes entidades:
 <img width="1917" height="911" alt="DER" src="https://github.com/user-attachments/assets/72c9d571-e8db-42da-92f4-33c999d85ab9" />
 As entidades que foram colocadas no modelo conceitual foi:
 
-Cliente - Animal - Consulta - Procedimento - Pagamento - Veterinario
+Cliente - Animal - Consulta - Procedimento - Pagamento - Veterinário
 
 # 3. Modelagem Lógica
 
@@ -141,11 +141,32 @@ Foram ao todo 4000 dados registrados em um total de 8 tabelas, sendo eles:
 
 • Telefone: 500 registros
 
-• Veterinario: 500 registros
+• Veterinário: 500 registros
 
-# 5.5. Criação dos Dados
-Estrutura que entrará no Banco de dados
+# 5.1 Criação dos Dados
+Estrutura de dados que entrará no Banco de dados
 
 # Animal
 https://github.com/user-attachments/assets/dec3bc1a-2264-428b-a792-066b3c5688f6
+
+# Cliente
+https://github.com/user-attachments/assets/5e0df9d8-a6eb-4081-b96f-68f5373a41d5
+
+# Consulta
+https://github.com/user-attachments/assets/c9ebf3a6-3794-4d0a-a05e-003a9bae6d23
+
+# Consulta_procedimento
+https://github.com/user-attachments/assets/b134f11a-129f-4b9d-b1c1-7fa6b97bbe6b
+
+# Pagamento
+https://github.com/user-attachments/assets/bb9498ff-8706-4bbe-9130-ba2040e7e480
+
+# Procedimento
+https://github.com/user-attachments/assets/fcbf264a-c4b7-4c8d-a55a-5a047f65d562
+
+# Telefone
+https://github.com/user-attachments/assets/e98797d7-487b-4dad-9524-0b162b15ee78
+
+# Veterinário
+https://github.com/user-attachments/assets/098482e4-0226-44e9-a954-8c7458a57afc
 
