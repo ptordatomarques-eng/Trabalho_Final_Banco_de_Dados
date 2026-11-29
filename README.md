@@ -74,3 +74,8 @@ Uma consulta pode possuir um ou vários pagamentos, permitindo o controle de par
 
 Cliente e telefone - 1:N
 Um cliente pode possuir um ou vários telefones cadastrados na clínica. Cada telefone está vinculado a um único cliente.
+
+# 1.4 Resultado esperado
+Com a implementação do Sistema de Gestão de Clínica Veterinária, a PetVida pretende informatizar seus processos administrativos e operacionais, facilitando o acesso às informações dos clientes e animais, o controle dos agendamentos, o registro dos atendimentos e o acompanhamento financeiro.
+
+O banco de dados deverá garantir que as informações estejam organizadas, relacionadas e disponíveis para consulta, contribuindo para a melhoria da qualidade dos serviços prestados pela clínica.
