@@ -27,15 +27,25 @@ Com a implantação do sistema, espera-se reduzir erros administrativos, melhora
 # 1.3 Identificação das entidades, atributos e relacionamentos
 Com base nas necessidades da clínica, foram identificadas sete entidades principais para o desenvolvimento do banco de dados.
 Entidades e atributos
-  *Entidade*               *Atributos*
-  Cliente	                  id_cliente, nome, CPF, e-mail, endereço
-  Telefone                  id_telefone, id_cliente, numero_telefone
-  Animal	                  id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
-  Veterinário	              id_veterinario, nome, CPF, crmv, especialidade
-  Consulta	                id_consulta, data, motivo, diagnóstico, observações, id_animal, id_veterinario
-  Procedimento              id_procedimento, nome, descrição
-  Consulta_Procedimento	    id_consulta, id_procedimento, quantidade
-  Pagamento	                id_pagamento, data do pagamento, valor, forma de pagamento,  id_consulta
+# Entidade
+   Cliente	                 
+   Telefone                 
+   Animal	                  
+   Veterinário	             
+   Consulta	               
+   Procedimento         
+   Consulta_Procedimento	    
+   Pagamento
+
+  # Atributos
+   id_cliente, nome, CPF, e-mail, endereço
+   id_telefone, id_cliente, numero_telefone
+	  id_animal, nome, raça, sexo, data de nascimento, peso, id_cliente
+   id_veterinario, nome, CPF, crmv, especialidade
+	  id_consulta, data, motivo, diagnóstico, observações, id_animal, id_veterinario
+   id_procedimento, nome, descrição
+   id_consulta, id_procedimento, quantidade
+   id_pagamento, data do pagamento, valor, forma de pagamento,  id_consulta
   
 Os identificadores de cada entidade são utilizados como chaves primárias (PK). Os campos que fazem referência a outras entidades são chaves estrangeiras (FK).
 
