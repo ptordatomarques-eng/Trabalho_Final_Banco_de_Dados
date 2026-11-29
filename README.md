@@ -25,7 +25,7 @@ O sistema deverá armazenar todas as informações em um banco de dados, permiti
 
 Com a implantação do sistema, espera-se reduzir erros administrativos, melhorar a organização dos atendimentos e proporcionar um serviço mais eficiente aos clientes e seus animais.
 
-# 1.3 Identificação das entidades, atributos e relacionamentos
+# 1.3 Identificação das Entidades, Atributos e Relacionamentos
 Com base nas necessidades da clínica, foram identificadas sete entidades principais para o desenvolvimento do banco de dados.
 Entidades e atributos
 # Entidade
@@ -98,13 +98,13 @@ A conversão do modelo conceitual para o modelo lógico ficou assim:
 O Banco de dados físico ficou assim
 <img width="1136" height="752" alt="Captura de tela 2026-11-29 192636" src="https://github.com/user-attachments/assets/05a2a45b-ad7c-41b8-b639-7a5dae0cb8fb" />
 
-# 4.1 Criação das tabelas
+# 4.1 Criação das Tabelas
 
 # Animal
 <img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
 
 # Cliente
-<img width="1836" height="838" alt="Captura de tela 2026-11-29 193907" src="https://github.com/user-attachments/assets/89f40362-d88b-4824-a512-8d1584c2340d" />
+<img width="1836" height="476" alt="Captura de tela 2026-11-29 193907" src="https://github.com/user-attachments/assets/d3743f15-8660-4717-a33a-3530ae9d9a51" />
 
 # Consulta
 <img width="1832" height="831" alt="Criação da tabela (consulta)" src="https://github.com/user-attachments/assets/f03e79ee-20b4-4e8e-846e-cb21fde24c54" />
@@ -123,3 +123,29 @@ O Banco de dados físico ficou assim
 
 # Veterinario
 <img width="1847" height="842" alt="Criação da tabela (veterinario)" src="https://github.com/user-attachments/assets/41c57d58-3a72-44b2-8248-abcbee00a471" />
+
+# 5. Dados
+Foram ao todo 4000 dados registrados em um total de 8 tabelas, sendo eles:
+
+• Animal: 500 registros
+
+• Cliente: 500 registros
+
+• Consulta: 500 registros
+
+• Consulta_pagamento: 500 registros
+
+• Pagamento: 500 registros
+
+• Procedimento: 500 registros
+
+• Telefone: 500 registros
+
+• Veterinario: 500 registros
+
+# 5.5. Criação dos Dados
+Estrutura que entrará no Banco de dados
+
+# Animal
+https://github.com/user-attachments/assets/dec3bc1a-2264-428b-a792-066b3c5688f6
+
