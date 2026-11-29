@@ -80,3 +80,8 @@ Um cliente pode possuir um ou vários telefones cadastrados na clínica. Cada te
 Com a implementação do Sistema de Gestão de Clínica Veterinária, a PetVida pretende informatizar seus processos administrativos e operacionais, facilitando o acesso às informações dos clientes e animais, o controle dos agendamentos, o registro dos atendimentos e o acompanhamento financeiro.
 
 O banco de dados deverá garantir que as informações estejam organizadas, relacionadas e disponíveis para consulta, contribuindo para a melhoria da qualidade dos serviços prestados pela clínica.
+
+# 2. Modelagem Conceitual
+
+O modelo conceitual identificou as seguintes entidades:
+<img width="1917" height="807" alt="DER" src="https://github.com/user-attachments/assets/ef20d06f-023c-476e-8d0b-397fc589268e" />
