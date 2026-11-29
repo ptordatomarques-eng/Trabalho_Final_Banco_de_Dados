@@ -88,3 +88,15 @@ O modelo conceitual identificou as seguintes entidades:
 As entidades que foram colocadas no modelo conceitual foi:
 
 Cliente - Animal - Consulta - Procedimento - Pagamento - Veterinario
+
+# 3. Modelagem Lógica
+
+A conversão do modelo conceitual para o modelo lógico ficou assim:
+<img width="1432" height="915" alt="MER" src="https://github.com/user-attachments/assets/f6f1975c-0ad7-4b5e-bf01-7a0ee6042223" />
+
+# 4. Modelagem Física
+O Banco de dados físico ficou assim
+<img width="1136" height="752" alt="Captura de tela 2026-11-29 192636" src="https://github.com/user-attachments/assets/05a2a45b-ad7c-41b8-b639-7a5dae0cb8fb" />
+
+# 4.1 Criação das tabelas
+<img width="1836" height="842" alt="Criação da tabela (animal)" src="https://github.com/user-attachments/assets/0d519515-9e19-421f-8168-951642a30075" />
