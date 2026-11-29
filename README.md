@@ -59,11 +59,18 @@ Os identificadores de cada entidade são utilizados como chaves primárias (PK).
 # Relacionamentos entre as entidades
 Cliente e Animal — 1:N
 Um cliente pode possuir um ou vários animais cadastrados na clínica. Cada animal está vinculado a um único cliente responsável.
+
 Animal e Consulta — 1:N
 Um animal pode realizar várias consultas ao longo do tempo. Cada consulta é registrada para um único animal.
+
 Veterinário e Consulta — 1:N
 Um veterinário pode realizar diversas consultas. Cada consulta é atribuída a um único veterinário responsável pelo atendimento.
+
 Consulta e Procedimento — N:N
 Uma consulta pode incluir vários procedimentos, como vacinação, exames e cirurgias. Um procedimento também pode ser realizado em diversas consultas. Esse relacionamento é representado pela entidade associativa Consulta_Procedimento.
+
 Consulta e Pagamento — 1:N
 Uma consulta pode possuir um ou vários pagamentos, permitindo o controle de parcelamentos. Cada pagamento está vinculado a uma única consulta.
+
+Cliente e telefone - 1:N
+Um cliente pode possuir um ou vários telefones cadastrados na clínica. Cada telefone está vinculado a um único cliente.
