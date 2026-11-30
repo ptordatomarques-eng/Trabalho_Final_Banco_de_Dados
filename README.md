@@ -1,4 +1,4 @@
-# Trabalho_Final_Banco_de_Dados
+# Trabalho Final Banco de Dados
 
 # 1. Cenário
 
